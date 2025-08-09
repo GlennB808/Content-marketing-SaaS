@@ -1,0 +1,26 @@
+{
+  "TikTok": {
+    "cta_variants": [
+      "Shop on TikTok Shop",
+      "Tap to shop",
+      "Grab it before it\u2019s gone"
+    ],
+    "notes": "Keep videos 9\u201330s. Lead with hook in first 2s. Use 2\u20133 hashtags. #ad disclosure on-screen."
+  },
+  "IG Reels": {
+    "cta_variants": [
+      "Shop link in bio",
+      "Save & share",
+      "Try it today"
+    ],
+    "notes": "9\u201330s. Text overlays matter. Use trending audio. Put CTA in first caption line."
+  },
+  "YouTube Shorts": {
+    "cta_variants": [
+      "Link in description",
+      "Comment for link",
+      "Try it now"
+    ],
+    "notes": "15\u201345s. Strong narration. Front-load value. Add pinned comment with link."
+  }
+}
